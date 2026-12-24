@@ -8,10 +8,10 @@ Entry for the make.fun bounty "The 2 AM Fridge Excuse": one line, under
 15 words, the funniest excuse a smart fridge gives at 2 AM when all the
 snacks are gone.
 
-`main.py` (Python 3 stdlib only) writes the line to `/output/entry.txt`,
-asserting the word and character limits before writing:
+`main.py` (Python 3 stdlib only, deterministic) writes the line to
+`/output/entry.txt`, asserting the word and character limits before writing:
 
-> I marked your snacks expired at 1:59 AM, then heroically disposed of them internally.
+> At 2 a.m. I dimmed my light, played dead, and you still ate everything.
 
-14 words, 85 characters — inside both the under-15-words brief and the
-gate's 1–100 character cap. See `NOTES.md` for the brainstorm.
+14 words, 71 characters — inside both the under-15-words brief and the
+100-character cap. The fridge tried to hide; the human ate everything anyway.
